@@ -37,4 +37,16 @@ This is a simple website developed using HTML, CSS and JavaScript as part of the
 
 ## Learning Outcomes
 
-- Understanding
+- Understanding basic web development.
+- Creating and managing GitHub repositories.
+- Creating branches and committing changes.
+- Creating pull requests and merging branches.
+- Understanding version control and collaboration.
+
+## Author
+
+Reha Shree A
+
+## Conclusion
+
+This project provides practical experience in website development and GitHub version control operations.
